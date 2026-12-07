@@ -15,6 +15,9 @@ venv/
 logs/
 *.log
 
+# Java / Maven
+java/target/
+
 # IDE
 .idea/
 .vscode/

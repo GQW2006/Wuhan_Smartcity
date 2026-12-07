@@ -52,13 +52,18 @@ onBeforeUnmount(() => {
   display: flex;
   align-items: center;
   justify-content: center;
-  background: #000;
   overflow: hidden;
+  /* 覆盖在地图之上，但不能挡住地图交互：空白区域点击穿透 */
+  z-index: 10;
+  pointer-events: none;
+  background: transparent;
 }
 
 .screen {
   position: relative;
   flex-shrink: 0;
   transform-origin: center center;
+  /* 具体可交互区域（面板/按钮）内部再单独恢复 pointer-events */
+  pointer-events: none;
 }
 </style>

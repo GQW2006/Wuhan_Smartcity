@@ -1,0 +1,55 @@
+server:
+  port: 5000
+
+spring:
+  application:
+    name: wuhan-smartcity-java
+  datasource:
+    # 与 Python 后端 backend/.env 使用同一个库
+    url: jdbc:postgresql://127.0.0.1:5432/Wuhan
+    username: postgres
+    password: "123123"
+    driver-class-name: org.postgresql.Driver
+  data:
+    redis:
+      # Docker 刚启动的 Redis，默认本机 6379、无密码；可通过环境变量覆盖
+      host: ${REDIS_HOST:127.0.0.1}
+      port: ${REDIS_PORT:6379}
+      password: ${REDIS_PASSWORD:}
+      database: ${REDIS_DATABASE:0}
+      timeout: 3s
+      connect-timeout: 3s
+
+# 缓存过期时间（秒），防止脏数据长期驻留
+app:
+  cache:
+    ttl-seconds: ${CACHE_TTL_SECONDS:120}
+    # 空结果（查不到）缓存时间更短，防止缓存穿透
+    empty-ttl-seconds: ${CACHE_EMPTY_TTL_SECONDS:60}
+    # 互斥锁：锁的自动过期时间与等待重建的最长时间（毫秒）
+    lock-ttl-millis: ${CACHE_LOCK_TTL_MILLIS:5000}
+    lock-wait-millis: ${CACHE_LOCK_WAIT_MILLIS:500}
+
+mybatis:
+  # SQL 统一放在 XML 映射文件中
+  mapper-locations: classpath:mapper/*.xml
+  configuration:
+    # 下划线列名 -> 驼峰属性（osm_id -> osmId 等）
+    map-underscore-to-camel-case: true
+
+logging:
+  level:
+    root: info
+    com.wuhan.smartcity: info
+    org.springframework: warn
+    com.zaxxer.hikari: warn
+  file:
+    name: logs/wuhan-smartcity.log
+  logback:
+    rollingpolicy:
+      max-file-size: 100MB
+      max-history: 30
+      total-size-cap: 1GB
+  pattern:
+    console: "%d{yyyy-MM-dd HH:mm:ss.SSS} %-5level [%thread] [%X{traceId:-}] %logger{36} - %msg%n"
+    file: "%d{yyyy-MM-dd HH:mm:ss.SSS} %-5level [%thread] [%X{traceId:-}] %logger{36} - %msg%n"

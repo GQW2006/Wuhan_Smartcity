@@ -31,6 +31,7 @@ import { ref, watch } from 'vue'
 import { DrawPolygon, DrawLine } from '@antv/l7-draw'
 
 import { useSceneMap } from '@/composables/useSceneMap'
+import { flyToCity } from '@/composables/useRotation'
 
 const sceneMap = useSceneMap()
 
@@ -53,21 +54,31 @@ const tools = ref([
   },
 ])
 
-const handleClick = (tool) => {
-  // 1. 切换到城市视角
-  map.flyTo({
-    center: [114.3, 30.5],
-    zoom: 12,
-    pitch: 30,
-  })
+const handleClick = async (tool) => {
+  if (!map || !scene) return
 
+  // 清除：直接结束并清空绘制，无需飞行
+  if (tool === 'Clear') {
+    if (draw) {
+      draw.disable()
+      draw.clear()
+    }
+    draw = null
+    return
+  }
+
+  // 切换工具前先清掉上一次的绘制
   if (draw) {
     draw.disable()
     draw.clear()
   }
+
+  // 暂停自转并飞到城市视角(zoom 14)，等相机停稳后再启用绘制，
+  // 避免地图移动过程中点击导致节点与鼠标错位
+  await flyToCity(map, { zoom: 14, pitch: 30 })
+
   switch (tool) {
     case 'DrawPolygon':
-      console.log('DrawPolygon')
       draw = new DrawPolygon(scene, {
         //展示面积
         areaOptions: {},
@@ -91,19 +102,10 @@ const handleClick = (tool) => {
         },
       })
       break
-    case 'Clear':
-      if (draw) {
-        draw.disable()
-        draw.clear()
-      }
-      draw = null
-      break
     default:
       return
   }
-  if (draw) {
-    draw.enable()
-  }
+  draw.enable()
 }
 watch(
   sceneMap,

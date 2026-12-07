@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "https://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.wuhan.smartcity.mapper.EventMapper">
+
+    <select id="select" resultType="com.wuhan.smartcity.entity.Event">
+        SELECT id, name, level, car_num, phone, event_num, area, ST_AsGeoJSON(geom) AS geojson
+        FROM "Wuhan_events"
+        <where>
+            <if test="id != null">
+                id = #{id}
+            </if>
+            <if test="name != null">
+                AND name = #{name}
+            </if>
+            <if test="level != null">
+                AND level = #{level}
+            </if>
+            <if test="carNum != null">
+                AND car_num = #{carNum}
+            </if>
+            <if test="phone != null">
+                AND phone = #{phone}
+            </if>
+            <if test="eventNum != null">
+                AND event_num = #{eventNum}
+            </if>
+            <if test="area != null">
+                AND area = #{area}
+            </if>
+        </where>
+    </select>
+
+    <insert id="insert">
+        INSERT INTO "Wuhan_events" (id, geom, name, level, car_num, phone, event_num, area)
+        VALUES (#{id}, ST_SetSRID(ST_GeomFromGeoJSON(#{geojson}), 4326),
+                #{name}, #{level}, #{carNum}, #{phone}, #{eventNum}, #{area})
+    </insert>
+
+    <delete id="deleteById">
+        DELETE FROM "Wuhan_events" WHERE id = #{id}
+    </delete>
+
+    <!-- 缓冲区面：geography 按米缓冲，再转回 4326 输出 GeoJSON -->
+    <select id="selectBufferGeoJson" resultType="string">
+        SELECT ST_AsGeoJSON(ST_Buffer(geom::geography, #{distance})::geometry)
+        FROM "Wuhan_events"
+        WHERE id = #{id}
+    </select>
+
+    <!-- 缓冲区内其他事故点（排除自身，按距离由近到远） -->
+    <select id="selectWithinBuffer" resultType="com.wuhan.smartcity.entity.Event">
+        SELECT id, name, level, car_num, phone, event_num, area, ST_AsGeoJSON(geom) AS geojson
+        FROM "Wuhan_events"
+        WHERE ST_DWithin(
+                geom::geography,
+                (SELECT geom FROM "Wuhan_events" WHERE id = #{id})::geography,
+                #{distance}
+              )
+          AND id != #{id}
+        ORDER BY ST_Distance(
+                geom::geography,
+                (SELECT geom FROM "Wuhan_events" WHERE id = #{id})::geography
+              )
+    </select>
+
+    <select id="selectByBbox" resultType="com.wuhan.smartcity.entity.Event">
+        SELECT id, name, level, car_num, phone, event_num, area, ST_AsGeoJSON(geom) AS geojson
+        FROM "Wuhan_events"
+        WHERE ST_Intersects(geom, ST_MakeEnvelope(#{minx}, #{miny}, #{maxx}, #{maxy}, 4326))
+        LIMIT #{limit}
+    </select>
+
+</mapper>

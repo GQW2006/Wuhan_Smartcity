@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "https://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.wuhan.smartcity.mapper.BuildingMapper">
+
+    <select id="select" resultType="com.wuhan.smartcity.entity.Building">
+        SELECT id, "Elevation" AS elevation, ST_AsGeoJSON(geom) AS geojson
+        FROM "Wuhan_Buildings"
+        <where>
+            <if test="id != null">
+                id = #{id}
+            </if>
+            <if test="elevation != null">
+                AND "Elevation" = #{elevation}
+            </if>
+        </where>
+    </select>
+
+    <select id="maxId" resultType="int">
+        SELECT COALESCE(MAX(id), 0) FROM "Wuhan_Buildings"
+    </select>
+
+    <!-- 实际库中 geom 为 2D Polygon，用 ST_Force2D 兼容前端可能传入的 3D 坐标 -->
+    <insert id="insert">
+        INSERT INTO "Wuhan_Buildings" (id, geom, "Elevation")
+        VALUES (#{id}, ST_SetSRID(ST_Force2D(ST_GeomFromGeoJSON(#{geojson})), 4326), #{elevation})
+    </insert>
+
+    <delete id="deleteById">
+        DELETE FROM "Wuhan_Buildings" WHERE id = #{id}
+    </delete>
+
+    <select id="selectByBbox" resultType="com.wuhan.smartcity.entity.Building">
+        SELECT id, "Elevation" AS elevation, ST_AsGeoJSON(geom) AS geojson
+        FROM "Wuhan_Buildings"
+        WHERE ST_Intersects(geom, ST_MakeEnvelope(#{minx}, #{miny}, #{maxx}, #{maxy}, 4326))
+        LIMIT #{limit}
+    </select>
+
+</mapper>

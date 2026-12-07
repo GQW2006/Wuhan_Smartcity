@@ -9,6 +9,7 @@
 <script setup>
 import { computed, ref } from 'vue'
 import { useSceneMap } from '@/composables/useSceneMap'
+import { pauseRotation } from '@/composables/useRotation'
 
 const sceneMap = useSceneMap()
 const isCityView = ref(false)
@@ -24,6 +25,9 @@ function flyTo() {
   if (!map || !scene) return
 
   isCityView.value = !isCityView.value
+
+  // 视角切换时暂停自转，避免自转的 jumpTo 打断本次 flyTo
+  pauseRotation()
 
   if (isCityView.value) {
     map.flyTo({

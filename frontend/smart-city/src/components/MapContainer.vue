@@ -65,11 +65,15 @@ provide(SCENE_MAP_KEY, sceneMap)
 
 <style scoped>
 .map-container {
-  position: relative;
-  width: 100%;
-  height: 100%;
+  /* 地图容器固定铺满真实窗口，不再被大屏缩放容器 transform */
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  background: #000;
 }
 .map-el {
+  position: absolute;
+  inset: 0;
   width: 100%;
   height: 100%;
 }

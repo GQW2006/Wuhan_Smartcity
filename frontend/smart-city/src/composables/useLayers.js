@@ -1,5 +1,4 @@
 import { reactive, readonly } from 'vue'
-
 /**
  * 图层注册表（模块级单例）
  *
@@ -51,9 +50,15 @@ export function registerLayer({ id, name, layer, visible = true }) {
   applyVisible(layer, visible)
   return item
 }
-
+import { useSceneMap } from "@/composables/useSceneMap.js";
 /** 注销图层（组件卸载时调用，避免面板里留着一个已经销毁的图层） */
 export function unregisterLayer(id) {
+  const sceneMap = useSceneMap()
+  const layer = instances.get(id)
+  if (layer) {
+    sceneMap.removeLayer(layer)
+    layer.destroy?.()
+  }
   instances.delete(id)
   const idx = state.layers.findIndex((it) => it.id === id)
   if (idx > -1) state.layers.splice(idx, 1)

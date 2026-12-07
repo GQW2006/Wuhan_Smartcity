@@ -4,7 +4,7 @@
     <button
       class="toggle-btn"
       :class="{ active: showPanel }"
-      @click="showPanel = !showPanel"
+      @click="togglePanel"
     >
       <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
         <circle cx="12" cy="12" r="9" />
@@ -100,6 +100,7 @@
 import { ref, onMounted, onBeforeUnmount } from 'vue'
 import { useSceneMap } from '@/composables/useSceneMap'
 import { useEventBuffer } from '@/composables/useEventBuffer'
+import { flyToCity, pauseRotation } from '@/composables/useRotation'
 import { getEvents } from '@/api'
 
 const sceneMap = useSceneMap()
@@ -129,10 +130,21 @@ onMounted(async () => {
   }
 })
 
+// 面板显隐：打开时暂停自转并飞到城市视角，便于选择目标点
+async function togglePanel() {
+  showPanel.value = !showPanel.value
+  if (showPanel.value) {
+    await flyToCity(sceneMap.value?.map, { zoom: 14, pitch: 30 })
+  }
+}
+
 // 执行分析：请求后端并渲染缓冲图层
 async function handleAnalyze() {
   const { scene } = sceneMap.value
   if (!scene) return
+
+  // 分析即开始使用地图工具，先暂停自转，避免打断后续 flyTo
+  pauseRotation()
 
   const target = eventOptions.value.find((e) => e.id === targetId.value)
   try {
@@ -160,6 +172,7 @@ function handleClear() {
 function rowClick(row) {
   const { scene, map } = sceneMap.value
   if (!scene || !map || !row.geometry) return
+  pauseRotation()
   map.flyTo({
     center: row.geometry.coordinates,
     zoom: 15,
