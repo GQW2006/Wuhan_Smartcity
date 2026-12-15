@@ -1,0 +1,2615 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "湖北省妇幼保健院街道口院区",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.3467415,
+     30.5305503
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "武汉大学医院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.358517,
+     30.5358227
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "中部战区总医院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.3393291,
+     30.5338009
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "东校区医院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.426617,
+     30.5109333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "华科主校区医院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.4089742,
+     30.5197195
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "武汉工程大学校医院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.3855969,
+     30.5032816
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "武汉明德肛肠医院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.377667,
+     30.5059923
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "武汉大学人民医院 (湖北省人民医院)",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.2938587,
+     30.537764
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "武汉市汉阳医院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.240368,
+     30.5510756
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "武汉市第五医院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.266232,
+     30.5505477
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "武汉科技大学附属天佑医院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.3210854,
+     30.5271303
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "武汉市第四医院（武胜路院区）",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.2614425,
+     30.5682947
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "武漢大學人民醫院 (湖北省人民醫院)東院 / 光谷中心醫院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.435297,
+     30.4440068
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "湖北省中医院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.3112818,
+     30.553436
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "中南财经政法大学校医院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.3824948,
+     30.4750301
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "湖北省肿瘤医院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.3591778,
+     30.5024362
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "校医院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.3054556,
+     30.4858763
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "武汉第一口腔医院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.2585746,
+     30.5972226
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "武汉儿童医院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.2827367,
+     30.6059206
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "江夏区第一人民医院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.3149596,
+     30.3735195
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "同济医院(光谷院区)",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.4581106,
+     30.4900883
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "武汉协和医院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.2692584,
+     30.5866493
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "武汉市第一医院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.2668678,
+     30.5744575
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "武汉同济医院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.2543508,
+     30.582095
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "武汉科技大学德康医院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.2885848,
+     30.4812647
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "武汉市金银潭医院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.2797453,
+     30.6688132
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "武汉市优抚医院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.2551434,
+     30.6190146
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "火神山医院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.0825943,
+     30.5302291
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "雷神山医院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.2863201,
+     30.432894
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "武汉市中心医院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.2895659,
+     30.58363
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "湖北省中西医结合医院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.2681994,
+     30.610113
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "武汉市中医医院(二桥分院)",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.2077929,
+     30.5683267
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "同济医学院医院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.2541974,
+     30.5880368
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "华中师范大学校医院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.3568837,
+     30.5219616
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "武汉市职业病防治院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.2748213,
+     30.5923573
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "武漢亞心總醫院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.1977249,
+     30.5029162
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "武汉同济航天城医院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.6635342,
+     30.604209
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "阳逻街卫生院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.5682,
+     30.6697522
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "湖北省中山医院(阳逻院区)",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.5782627,
+     30.6789415
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "新洲区中医医院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.8003778,
+     30.854446
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "新洲区妇幼保健院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.7923694,
+     30.8363366
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "武汉市新洲区人民医院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.7979795,
+     30.8455815
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "中国人民解放军第一六一医院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.3035273,
+     30.6182847
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "武汉都市妇产医院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.2589655,
+     30.5991201
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "普爱医院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.1992149,
+     30.5953361
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "楷恩医院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.3839931,
+     30.5327915
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "湖北省中医院光谷院区",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.4026974,
+     30.507942
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "武汉长动医院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.4056187,
+     30.5081899
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "武汉市第九医院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.3745043,
+     30.6258101
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "黄陂区妇幼保健院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.3663081,
+     30.888038
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "黄陂区人民医院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.3651228,
+     30.8900187
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "长江航运总医院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.2818852,
+     30.6090418
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "武汉市第六医院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.2850232,
+     30.6026358
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "金银湖街社区卫生服务中心（北院区）",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.2157662,
+     30.667096
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "湖北省妇幼保健院洪山院区",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.286262,
+     30.4813253
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "湖北省人民医院(武汉大学人民医院)洪山院区",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.2791988,
+     30.4769123
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "武汉市武昌医院南湖院区",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.335189,
+     30.4942774
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "中国人民解放军空降兵部队医院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.2993929,
+     30.6231721
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "王家河衛生院長堰分院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.4463473,
+     31.0097101
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "校医院",
+    "type": "clinic",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.3483112,
+     30.4762599
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "新洲区仓埠中心卫生院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.5953253,
+     30.8337133
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "武汉市光谷第二人民医院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.6025633,
+     30.4956527
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "武汉市第四医院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.2377008,
+     30.6581029
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "索河街道卫生院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.9005353,
+     30.5253716
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "东西湖区第二人民医院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.2491769,
+     30.6526228
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "武汉常福医院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.9573659,
+     30.4502375
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "汉兴街社区卫生服务中心",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.2558425,
+     30.6325315
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "武汉市中心医院（后湖院区）",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.260088,
+     30.6309172
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "武汉艾格眼科医院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.2756873,
+     30.6252994
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "武汉市武东医院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.4573417,
+     30.5770553
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "武东街道东区社区卫生服务中心",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.4582239,
+     30.5815949
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "武钢第二职工医院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.4824912,
+     30.6047275
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "协和东西湖医院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.1266783,
+     30.6503422
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "东西湖区康复医院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.1179436,
+     30.646029
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "武汉泰康之家楚园康复医院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.4874299,
+     30.5697238
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "武汉市武昌医院(西区)",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.3359315,
+     30.604838
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "武汉市武昌医院（东区）",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.3398839,
+     30.6078311
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "武汉市汉口医院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.2949078,
+     30.6279459
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "武汉市心理医院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.3032602,
+     30.6272228
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "湖北大中中医院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.3171829,
+     30.5333956
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "武汉市第八医院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.2993137,
+     30.6511548
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "商职医院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.3356223,
+     30.6647705
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "武汉市中医医院汉口院区",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.2923304,
+     30.590866
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "武汉市红十字会医院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.2677537,
+     30.6164945
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "关山街社区卫生服务站",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.4065214,
+     30.5101016
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "大集街卫生院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.0463673,
+     30.5088666
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "武汉市第七医院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.3264354,
+     30.5444176
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "武汉首义玛丽亚妇产医院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.3044114,
+     30.5371478
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "车站社区卫生服务中心",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.2905289,
+     30.5932778
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "湖北省中西医结合医院中山分部",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.2917312,
+     30.5916626
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "武汉市第三医院（首义院区）",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.2974655,
+     30.5432093
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "协和医院肿瘤诊疗研究中心",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.257475,
+     30.6153629
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "协和医院（金银湖院区）",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.1900372,
+     30.6746503
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "武汉市肺科医院新院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.1657785,
+     30.6134709
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "省中西医结合医院江北院区",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.2729141,
+     30.5921308
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "武汉市辛安渡街卫生院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.9318674,
+     30.7436695
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "武汉市新沟镇街卫生院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.9414759,
+     30.6957997
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "东西湖区东山街卫生院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.0125145,
+     30.7772526
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "武汉市东西湖区妇幼保健院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.1272972,
+     30.6297111
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "东西湖中医医院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.1272828,
+     30.6284287
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "武汉华茂医院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.238067,
+     30.6205129
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "冶金街社区卫生服务中心",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.4005648,
+     30.6272312
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "华润武钢总医院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.3980412,
+     30.6344026
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "武汉市第三医院光谷院区",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.4051695,
+     30.5013704
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "武汉市第三医院未来科技城院区",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.5992097,
+     30.4730315
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "武汉市普仁江岸医院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.322921,
+     30.6374807
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "武汉市汉口医院（东区）",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.3145268,
+     30.6304964
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "武汉科技大学附属第二医院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.2592208,
+     30.4459003
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "武汉市蔡甸区妇幼保健院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.0290577,
+     30.5855717
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "武汉大学口腔医院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.3606233,
+     30.5244401
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "武汉中西医结合骨科医院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.3614865,
+     30.5234646
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "武汉大学中南医院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.3472793,
+     30.5557823
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "武汉珂信肿瘤医院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.2655488,
+     30.4676837
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "武汉交通职业学院校医院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.2628337,
+     30.4300293
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "湖北省中医院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.3045604,
+     30.5530757
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "中建三局武汉中心医院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.3422636,
+     30.510551
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "湖北省直属机关医院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.3400506,
+     30.5459998
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "荣军医院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.3718676,
+     30.5080757
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "武汉市蔡甸区中医医院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.0214409,
+     30.5795737
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "华中科技大学协和江北医院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.0386599,
+     30.5653129
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "武汉市济和医院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.0268913,
+     30.5739124
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "蔡甸区红十字会医院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.031711,
+     30.5744097
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "湖北省地质职工医院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.3668455,
+     30.5313931
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "武汉市东湖医院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.3927762,
+     30.5369989
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "虎泉医院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.3633496,
+     30.5167695
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "武汉市第七医院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.3281373,
+     30.5916599
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "武汉南大门综合医院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.3233586,
+     30.4878857
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "武汉儿童医院(西院区)",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.1918251,
+     30.5092308
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "湖北省第三人民医院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.2485382,
+     30.5714938
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "武汉大学中南医院光谷院区",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.5141082,
+     30.5451236
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "梨园医院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.372851,
+     30.5840965
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "武汉理工大学余家头校区医院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.350843,
+     30.6058182
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "武汉博大医院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.2841943,
+     30.581932
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "江岸区先锋医院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.284222,
+     30.5887033
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "武汉市第八医院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.3000568,
+     30.6060589
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "武汉亚洲心脏病医院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.2770445,
+     30.5854626
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "武汉市汉水医院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.2353011,
+     30.5777662
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "武汉博仕肛肠医院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.3105842,
+     30.5553859
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "武汉理工大学校医院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.3420498,
+     30.5254591
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "中国地质大学医院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.3977511,
+     30.5231498
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "武昌医院体检中心",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.3399096,
+     30.6076941
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "武汉艾尔眼科医院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.3138701,
+     30.5418413
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "武汉市第四医院常青分院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.2301337,
+     30.6385447
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "武汉市第四健康门诊",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.2148304,
+     30.561203
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "武汉科技大学附属普仁医院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.375194,
+     30.6342616
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Wuhan Mental Health Center",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.2684131,
+     30.577025
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "武汉新洲佳人医院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.8027616,
+     30.8350412
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "武汉大学医院二门诊部",
+    "type": "clinic",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.352178,
+     30.5315197
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "洪山区梨园街社区卫生服务中心",
+    "type": "clinic",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.3439911,
+     30.5898976
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "武汉京都结石医院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.3406523,
+     30.5960435
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "青山区红卫路街社区卫生服务中心",
+    "type": "clinic",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.3677938,
+     30.6248791
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "新洲区邾城街第二社区卫生服务中心",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.7915284,
+     30.8458487
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "门诊部",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.3746051,
+     30.6264521
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "急诊",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.3747013,
+     30.6263325
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "武汉市汉口医院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.2951136,
+     30.6284624
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "武汉德亚口腔医院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.2567883,
+     30.617982
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "汉阳爱尔眼科医院",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.222595,
+     30.563268
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "未来科技城社区卫生服务站",
+    "type": "clinic",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.5358037,
+     30.4969243
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "门诊部",
+    "type": "doctors",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.3462788,
+     30.5300386
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "急诊部",
+    "type": "doctors",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.3464474,
+     30.5304686
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "广埠屯社区卫生服务站",
+    "type": "clinic",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.3578774,
+     30.5279156
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "东湖路社区卫生服务站",
+    "type": "clinic",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.3626377,
+     30.5647039
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "口腔/诊所",
+    "type": "clinic",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.5334509,
+     30.4982504
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "口腔急诊",
+    "type": "doctors",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.3604111,
+     30.5241109
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "湖北省疾病预防控制中心门诊部",
+    "type": "clinic",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.3681684,
+     30.5273882
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "湖北省地质医院口腔诊疗中心",
+    "type": "doctors",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.3672835,
+     30.5313249
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "狂犬病暴露预防处置门诊",
+    "type": "doctors",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.3665255,
+     30.531377
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "睡眠医学科",
+    "type": "doctors",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.3900464,
+     30.536834
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "武汉市急救中心华师急救站",
+    "type": "doctors",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.356591,
+     30.5222944
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "体检中心",
+    "type": "doctors",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.3473822,
+     30.5553227
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "骨科中心",
+    "type": "doctors",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.3479186,
+     30.5553435
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Wuhan Union Hospital",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.2692608,
+     30.5867929
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Wuhan Union Hospital",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.2692769,
+     30.5869201
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "急救中心",
+    "type": "hospital",
+    "grade": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.5147208,
+     30.5448873
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "https://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.wuhan.smartcity.mapper.RouteMapper">
+
+    <!-- 事故点 → POI 最快路径：
+         1. start_v / end_v 用 KNN(<->) 把两个点吸附到最近路网顶点
+         2. pgr_dijkstra 以 cost（秒）为成本跑最短路（reverse_cost 同值 = 无向图）
+         3. JOIN 回路段表：汇总里程(length_m)和耗时(cost)，合并成一条线输出 -->
+    <select id="routeEventToPoi" resultType="com.wuhan.smartcity.entity.RouteResult">
+        WITH start_v AS (
+            SELECT v.id FROM roads_vertices v, "Wuhan_events" e
+            WHERE e.id = #{eventId}
+            ORDER BY v.geom &lt;-&gt; e.geom
+            LIMIT 1
+        ),
+        end_v AS (
+            SELECT v.id FROM roads_vertices v, "Wuhan_hospitalpois" p
+            WHERE p.id = #{poiId}
+            ORDER BY v.geom &lt;-&gt; p.geom
+            LIMIT 1
+        ),
+        route AS (
+            SELECT * FROM pgr_dijkstra(
+                'SELECT id, source, target, cost, reverse_cost FROM roads_noded',
+                (SELECT id FROM start_v), (SELECT id FROM end_v), false)
+        )
+        SELECT ROUND(CAST(SUM(n.length_m) AS numeric), 1) AS "distanceM",
+               ROUND(CAST(SUM(r.cost) AS numeric), 0)     AS "durationS",
+               ST_AsGeoJSON(ST_Union(n.geom))             AS geojson
+        FROM route r
+        JOIN roads_noded n ON n.id = r.edge
+        WHERE r.edge &gt; 0
+    </select>
+
+</mapper>

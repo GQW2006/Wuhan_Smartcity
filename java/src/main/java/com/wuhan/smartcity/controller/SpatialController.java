@@ -14,6 +14,8 @@ import com.wuhan.smartcity.mapper.RoadMapper;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RequestParam;
 import org.springframework.web.bind.annotation.RestController;
+import com.wuhan.smartcity.mapper.HospitalPoisMapper;
+import com.wuhan.smartcity.entity.HospitalPois;
 
 import java.util.ArrayList;
 import java.util.LinkedHashMap;
@@ -28,13 +30,16 @@ public class SpatialController {
     private final RoadMapper roadMapper;
     private final BuildingMapper buildingMapper;
     private final CacheService cacheService;
+    private final HospitalPoisMapper hospitalPoisMapper;
 
     public SpatialController(EventMapper eventMapper, RoadMapper roadMapper,
-                             BuildingMapper buildingMapper, CacheService cacheService) {
+                             BuildingMapper buildingMapper, CacheService cacheService,
+                             HospitalPoisMapper hospitalPoisMapper) {
         this.eventMapper = eventMapper;
         this.roadMapper = roadMapper;
         this.buildingMapper = buildingMapper;
         this.cacheService = cacheService;
+        this.hospitalPoisMapper = hospitalPoisMapper;
     }
 
     /** GET /api/spatial/bbox?minx=&miny=&maxx=&maxy=&layer=events&limit=1000 */
@@ -60,6 +65,7 @@ public class SpatialController {
             Map<String, Object> data = switch (layer) {
                 case "events" -> eventsByBbox(minx, miny, maxx, maxy, limit);
                 case "roads" -> roadsByBbox(minx, miny, maxx, maxy, limit);
+                case "pois" -> poisByBbox(minx, miny, maxx, maxy, limit);
                 default -> buildingsByBbox(minx, miny, maxx, maxy, limit);
             };
             List<?> features = (List<?>) data.get("features");
@@ -83,6 +89,8 @@ public class SpatialController {
             properties.put("phone", record.getPhone());
             properties.put("event_num", record.getEventNum());
             properties.put("area", record.getArea());
+            properties.put("status", record.getStatus());
+            properties.put("occurred_at", record.getOccurredAT());
             features.add(GeoJsonUtil.feature(properties, GeoJsonUtil.readGeometry(record.getGeojson())));
         }
         return GeoJsonUtil.featureCollection(features);
@@ -113,4 +121,19 @@ public class SpatialController {
         }
         return GeoJsonUtil.featureCollection(features);
     }
+    private Map<String, Object> poisByBbox(double minx, double miny, double maxx, double maxy, int limit) {
+        List<HospitalPois> records = hospitalPoisMapper.selectByBbox(minx, miny, maxx, maxy, limit);
+        List<Map<String, Object>> features = new ArrayList<>(records.size());
+        for (HospitalPois record : records) {
+            Map<String, Object> properties = new LinkedHashMap<>();
+            properties.put("id", record.getId());
+            properties.put("name", record.getName());
+            properties.put("type", record.getType());
+            properties.put("grade", record.getGrade());
+            properties.put("area", record.getArea());
+            features.add(GeoJsonUtil.feature(properties, GeoJsonUtil.readGeometry(record.getGeojson())));
+    }
+    return GeoJsonUtil.featureCollection(features);
+}
+
 }

@@ -2,9 +2,11 @@
 <!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
         "https://mybatis.org/dtd/mybatis-3-mapper.dtd">
 <mapper namespace="com.wuhan.smartcity.mapper.EventMapper">
-
+    <!-- 查询事件列表 -->
     <select id="select" resultType="com.wuhan.smartcity.entity.Event">
-        SELECT id, name, level, car_num, phone, event_num, area, ST_AsGeoJSON(geom) AS geojson
+        SELECT id, name, level, car_num, phone, event_num, area, status,
+               to_char(occurred_at, 'YYYY-MM-DD HH24:MI:SS') AS occurred_at,
+               ST_AsGeoJSON(geom) AS geojson
         FROM "Wuhan_events"
         <where>
             <if test="id != null">
@@ -28,15 +30,26 @@
             <if test="area != null">
                 AND area = #{area}
             </if>
+            <if test="status != null">
+                AND status = #{status}
+            </if>
+            <if test="startTime != null">
+                AND occurred_at &gt; #{startTime}::timestamp
+            </if>
+            <if test="endTime != null">
+                AND occurred_at &lt; #{endTime}::timestamp
+            </if>
         </where>
     </select>
 
+    <!-- 插入事件：occurred_at 由数据库默认值填充；status 由后端传入（未传时 controller 兜底为 reported） -->
     <insert id="insert">
-        INSERT INTO "Wuhan_events" (id, geom, name, level, car_num, phone, event_num, area)
+        INSERT INTO "Wuhan_events" (id, geom, name, level, car_num, phone, event_num, area, status)
         VALUES (#{id}, ST_SetSRID(ST_GeomFromGeoJSON(#{geojson}), 4326),
-                #{name}, #{level}, #{carNum}, #{phone}, #{eventNum}, #{area})
+                #{name}, #{level}, #{carNum}, #{phone}, #{eventNum}, #{area}, #{status})
     </insert>
 
+    <!-- 删除事件 -->
     <delete id="deleteById">
         DELETE FROM "Wuhan_events" WHERE id = #{id}
     </delete>
@@ -50,7 +63,9 @@
 
     <!-- 缓冲区内其他事故点（排除自身，按距离由近到远） -->
     <select id="selectWithinBuffer" resultType="com.wuhan.smartcity.entity.Event">
-        SELECT id, name, level, car_num, phone, event_num, area, ST_AsGeoJSON(geom) AS geojson
+        SELECT id, name, level, car_num, phone, event_num, area, status,
+               to_char(occurred_at, 'YYYY-MM-DD HH24:MI:SS') AS occurred_at,
+               ST_AsGeoJSON(geom) AS geojson
         FROM "Wuhan_events"
         WHERE ST_DWithin(
                 geom::geography,
@@ -65,10 +80,34 @@
     </select>
 
     <select id="selectByBbox" resultType="com.wuhan.smartcity.entity.Event">
-        SELECT id, name, level, car_num, phone, event_num, area, ST_AsGeoJSON(geom) AS geojson
+        SELECT id, name, level, car_num, phone, event_num, area, status,
+               to_char(occurred_at, 'YYYY-MM-DD HH24:MI:SS') AS occurred_at,
+               ST_AsGeoJSON(geom) AS geojson
         FROM "Wuhan_events"
         WHERE ST_Intersects(geom, ST_MakeEnvelope(#{minx}, #{miny}, #{maxx}, #{maxy}, 4326))
         LIMIT #{limit}
+    </select>
+
+    <!-- 更新事件状态 -->
+    <update id="updateStatus">
+        UPDATE "Wuhan_events" SET status = #{status} WHERE id = #{id}
+    </update>
+
+    <!-- DBSCAN 事故黑点聚类：投影到 EPSG:4547（单位米）后按米聚类，中心点转回 4326 输出 -->
+    <select id="selectClusters" resultType="com.wuhan.smartcity.entity.EventCluster">
+        WITH clustered AS (
+            SELECT geom, level,
+                ST_ClusterDBSCAN(ST_Transform(geom, 4547), #{eps}, #{minPoints}) OVER () AS cluster_id
+            FROM "Wuhan_events"
+        )
+        SELECT cluster_id AS "clusterId",
+            COUNT(*) AS count,
+            ROUND(AVG(level)::numeric, 1) AS "avgLevel",
+            ST_AsGeoJSON(ST_Transform(ST_Centroid(ST_Collect(ST_Transform(geom, 4547))), 4326)) AS geojson
+        FROM clustered
+        WHERE cluster_id IS NOT NULL
+        GROUP BY cluster_id
+        ORDER BY count DESC
     </select>
 
 </mapper>

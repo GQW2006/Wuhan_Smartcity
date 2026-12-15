@@ -39,10 +39,11 @@ function createHighlightLayer(features) {
   if (type === 'Point' || type === 'MultiPoint') {
     return new PointLayer({ zIndex: 8 })
       .source(data)
-      .shape('circle')
+      .shape('radar') // 雷达扫描效果
       .size(14)
-      .color('#ffd200')
-      .style({ opacity: 1, stroke: '#fff', strokeWidth: 2 })
+      .color('#ff3b3b')
+      .animate(true)
+      .style({ opacity: 0.9 })
   }
   if (type === 'LineString' || type === 'MultiLineString') {
     return new LineLayer({ zIndex: 8 })

@@ -20,6 +20,9 @@ public class EventRequest {
 
     private String area;
 
+    /** 可选：初始处置状态（reported / processing / closed），不传由后端默认 reported */
+    private String status;
+
     /** GeoJSON 几何对象，例如 {"type":"Point","coordinates":[lng,lat]} */
     private JsonNode geom;
 
@@ -71,6 +74,14 @@ public class EventRequest {
         this.area = area;
     }
 
+    public String getStatus() {
+        return status;
+    }
+
+    public void setStatus(String status) {
+        this.status = status;
+    }
+
     public JsonNode getGeom() {
         return geom;
     }
@@ -78,4 +89,5 @@ public class EventRequest {
     public void setGeom(JsonNode geom) {
         this.geom = geom;
     }
+    
 }

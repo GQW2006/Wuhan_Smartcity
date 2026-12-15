@@ -6,6 +6,8 @@
       <ViewSwitch />
       <EventsQuery />
       <BufferAnalysis />
+      <AddEvent />
+      <HeatAnalysis />
       <MeasureTools />
     </div>
   </footer>
@@ -16,7 +18,9 @@ import ChartsToggle from "./ChartsToggle.vue";
 import ViewSwitch from "./ViewSwitch.vue";
 import EventsQuery from "./EventsQuery.vue";
 import BufferAnalysis from "./BufferAnalysis.vue";
+import AddEvent from "./AddEvent.vue";
 import MeasureTools from "./MeasureTools.vue";
+import HeatAnalysis from "./HeatAnalysis.vue";
 
 const show = defineModel();
 </script>

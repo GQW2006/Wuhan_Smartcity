@@ -17,4 +17,6 @@ public class Event {
     private String area;
     /** ST_AsGeoJSON(geom) 的结果 */
     private String geojson;
+    private String status;
+    private String occurredAT;
 }

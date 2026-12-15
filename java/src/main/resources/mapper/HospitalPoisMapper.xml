@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "https://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.wuhan.smartcity.mapper.HospitalPoisMapper">
+
+    <select id="select" resultType="com.wuhan.smartcity.entity.HospitalPois">
+        SELECT id, name, type, grade, area, ST_AsGeoJSON(geom) AS geojson
+        FROM "Wuhan_hospitalpois"
+        <where>
+            <if test="id != null">
+                id = #{id}
+            </if>
+            <if test="type != null">
+                AND type = #{type}
+            </if>
+            <if test="name != null">
+                AND name LIKE '%' || #{name} || '%'
+            </if>
+            <if test="grade != null">
+                AND grade = #{grade}
+            </if>
+            <if test="area != null">
+                AND area = #{area}
+            </if>
+        </where>
+    </select>
+
+    <select id="maxId" resultType="int">
+        SELECT COALESCE(MAX(id), 0) FROM "Wuhan_hospitalpois"
+    </select>
+
+    <insert id="insert">
+        INSERT INTO "Wuhan_hospitalpois" (id, geom, type, name, grade, area)
+        VALUES (#{id}, ST_SetSRID(ST_GeomFromGeoJSON(#{geojson}), 4326),
+                #{type}, #{name}, #{grade}, #{area})
+    </insert>
+
+    <delete id="deleteById">
+        DELETE FROM "Wuhan_hospitalpois" WHERE id = #{id}
+    </delete>
+
+    <select id="selectByBbox" resultType="com.wuhan.smartcity.entity.HospitalPois">
+        SELECT id, name, type, grade, area, ST_AsGeoJSON(geom) AS geojson
+        FROM "Wuhan_hospitalpois"
+        WHERE ST_Intersects(geom, ST_MakeEnvelope(#{minx}, #{miny}, #{maxx}, #{maxy}, 4326))
+        LIMIT #{limit}
+    </select>
+
+<!-- 距事故点最近的 k 个设施：KNN 排序走 GiST 索引，distance 用 geography 按米计算 -->
+    <select id="selectNearest" resultType="com.wuhan.smartcity.entity.HospitalPois">
+        SELECT p.id, p.name, p.type, p.grade, p.area,
+           ST_AsGeoJSON(p.geom) AS geojson,
+           ROUND(CAST(ST_Distance(p.geom::geography, e.geom::geography) AS numeric), 1) AS distance
+        FROM "Wuhan_hospitalpois" p, "Wuhan_events" e
+        WHERE e.id = #{eventId}
+        AND p.type = #{type}
+        ORDER BY p.geom &lt;-&gt; e.geom
+        LIMIT #{k}
+    </select>
+
+
+</mapper>

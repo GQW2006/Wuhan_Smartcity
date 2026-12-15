@@ -73,6 +73,14 @@
             <optional>true</optional>
         </dependency>
 
+        <!-- 热部署：类文件变更后自动快速重启，免去手动重启 -->
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-devtools</artifactId>
+            <scope>runtime</scope>
+            <optional>true</optional>
+        </dependency>
+
         <dependency>
             <groupId>org.springframework.boot</groupId>
             <artifactId>spring-boot-starter-test</artifactId>
