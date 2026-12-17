@@ -4,6 +4,20 @@
 > 前端通过 GeoJSON 接口渲染武汉建筑、道路、交通事件与医院 POI，配套图表统计面板与地图交互工具；
 > 后端基于 PostGIS 提供空间查询（bbox、缓冲区、KNN 最近设施、DBSCAN 聚类），并基于 pgRouting 提供路网最短路径规划。
 
+## 📸 界面预览
+
+<table>
+  <tr>
+    <td width="50%"><img src="docs/images/main-city.png" alt="武汉城市视角大屏" /><br /><sub>城市视角：三维建筑 + 道路流线动画 + 面积测量 + 左右统计图表</sub></td>
+    <td width="50%"><img src="docs/images/globe.png" alt="3D 地球视角大屏" /><br /><sub>地球视角：globe 投影 + 大气层，地球 / 城市双视角自由切换</sub></td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center"><img src="docs/images/responsive-1280.png" width="62%" alt="1280 分辨率自适应" /><br /><sub>1280×720 窗口下按 1920×1080 设计稿等比缩放，图表与地图不挤压变形</sub></td>
+  </tr>
+</table>
+
+> 事故查询（雷达扫描高亮）、缓冲区分析、最近医院调度与路径规划等功能需本地启动后交互查看，启动方式见下方「快速开始」。
+
 ## ✨ 功能特性
 
 - **3D 地球 / 城市双视角**
